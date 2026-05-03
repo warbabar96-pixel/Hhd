@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WAR BABAR</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Orbitron', sans-serif;
+  scroll-behavior:smooth;
+}
+
+body{
+  background:black;
+  color:white;
+}
+
+/* VIDEO FIXED */
+.video-bg video{
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  z-index:-2;
+}
+
+.overlay{
+  position:fixed;
+  width:100%;
+  height:100%;
+  background:rgba(0,0,0,0.75);
+  z-index:-1;
+}
+
+/* NAVBAR */
+.navbar{
+  position:fixed;
+  width:100%;
+  display:flex;
+  justify-content:space-between;
+  padding:15px 25px;
+}
+
+.logo{
+  color:#ff6600;
+  font-weight:bold;
+}
+
+.menu a{
+  margin-left:20px;
+  color:white;
+  text-decoration:none;
+}
+
+.menu a:hover{
+  color:#ff6600;
+}
+
+/* HERO */
+.hero{
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  flex-direction:column;
+  text-align:center;
+}
+
+.hero h1{
+  font-size:85px;
+  animation:glow 2s infinite alternate;
+}
+
+@keyframes glow{
+  from{ text-shadow:0 0 10px #fff,0 0 20px #ff6600;}
+  to{ text-shadow:0 0 30px #fff,0 0 60px #ff6600;}
+}
+
+/* SOCIAL */
+.social-box{
+  margin-top:25px;
+  padding:12px 30px;
+  border-radius:40px;
+  background:rgba(255,255,255,0.08);
+  backdrop-filter:blur(12px);
+  display:flex;
+  gap:25px; /* spacing fixed */
+  animation:float 4s infinite;
+}
+
+@keyframes float{
+  0%,100%{ transform:translateY(0); }
+  50%{ transform:translateY(-8px); }
+}
+
+.social-box img{
+  width:28px;
+  transition:0.3s;
+}
+
+.social-box img:hover{
+  transform:scale(1.4);
+  filter:drop-shadow(0 0 15px #ff6600);
+}
+
+/* SECTIONS */
+.section{
+  padding:120px 20px;
+  text-align:center;
+}
+
+.section h2{
+  color:#ff6600;
+  margin-bottom:25px;
+}
+
+/* SKILL CARD */
+.skill-box{
+  margin:30px auto;
+  max-width:650px;
+  padding:25px;
+  border-radius:20px;
+  background:linear-gradient(145deg,#111,#1a1a1a);
+  box-shadow:0 0 20px rgba(255,102,0,0.5);
+  transition:0.3s;
+}
+
+.skill-box:hover{
+  transform:scale(1.05);
+  box-shadow:0 0 35px #ff6600;
+}
+
+/* PROGRESS */
+.progress{
+  width:100%;
+  height:10px;
+  background:#222;
+  border-radius:10px;
+  margin-top:15px;
+}
+
+.bar{
+  height:100%;
+  width:0;
+  background:#ff6600;
+  border-radius:10px;
+  transition:2s;
+}
+
+/* FOOTER */
+.footer{
+  text-align:center;
+  padding:30px;
+  font-size:13px;
+  opacity:0.7;
+}
+</style>
+</head>
+
+<body>
+
+<!-- VIDEO -->
+<div class="video-bg">
+  <video autoplay muted loop playsinline>
+    <source src="./bg.mp4" type="video/mp4">
+  </video>
+</div>
+
+<div class="overlay"></div>
+
+<!-- NAVBAR -->
+<div class="navbar">
+  <div class="logo">WAR STUDIO</div>
+  <div class="menu">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+  </div>
+</div>
+
+<!-- HERO -->
+<div class="hero">
+  <h1>WAR<br>BABAR</h1>
+
+  <div class="social-box">
+    <a href="https://discord.gg/AnT7AXwB"><img src="https://cdn-icons-png.flaticon.com/512/2111/2111370.png"></a>
+    <a href="https://t.me/HG_HORUS"><img src="https://cdn-icons-png.flaticon.com/512/2111/2111646.png"></a>
+    <a href="https://wa.me/919186187064"><img src="https://cdn-icons-png.flaticon.com/512/733/733585.png"></a>
+    <a href="https://www.instagram.com/war_babar"><img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png"></a>
+    <a href="https://www.reddit.com/u/war_babr"><img src="https://cdn-icons-png.flaticon.com/512/2111/2111589.png"></a>
+    <a href="https://www.snapchat.com/add/war_babar009"><img src="https://cdn-icons-png.flaticon.com/512/2111/2111548.png"></a>
+    <a href="https://github.com/warbabar96-pixel/Library"><img src="https://cdn-icons-png.flaticon.com/512/733/733553.png"></a>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<div class="section" id="about">
+  <h2>ABOUT ME</h2>
+  <p>
+    I am WAR BABAR, a passionate and creative digital developer with more than 3 years of experience 
+    in designing modern and high-quality web experiences. My focus is on building visually stunning 
+    interfaces combined with smooth functionality. I continuously explore new technologies and design 
+    trends to create unique and powerful digital projects. My goal is to develop systems that are not 
+    only visually impressive but also highly functional and user-friendly.
+  </p>
+</div>
+
+<!-- SKILLS -->
+<div class="section" id="skills">
+  <h2>MY SKILLS</h2>
+
+  <div class="skill-box">
+    <h3>Web Development</h3>
+    <p>I create responsive and modern websites with smooth animations and optimized performance.</p>
+    <div class="progress"><div class="bar" data-width="90%"></div></div>
+  </div>
+
+  <div class="skill-box">
+    <h3>UI/UX Design</h3>
+    <p>I design clean, professional and engaging user interfaces focused on user experience.</p>
+    <div class="progress"><div class="bar" data-width="85%"></div></div>
+  </div>
+
+  <div class="skill-box">
+    <h3>Creative Design</h3>
+    <p>I build visually strong and unique designs that stand out and attract attention.</p>
+    <div class="progress"><div class="bar" data-width="80%"></div></div>
+  </div>
+
+</div>
+
+<!-- PROJECTS -->
+<div class="section" id="projects">
+  <h2>MY PROJECTS</h2>
+  <p>
+    I have developed multiple creative projects including portfolio websites, UI concepts, and 
+    experimental designs that showcase my skills and creativity.
+  </p>
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+  © 2026 WAR STUDIO. All Rights Reserved.
+</div>
+
+<script>
+let bars=document.querySelectorAll(".bar");
+
+window.addEventListener("scroll",()=>{
+  bars.forEach(bar=>{
+    if(bar.getBoundingClientRect().top < window.innerHeight){
+      bar.style.width=bar.dataset.width;
+    }
+  });
+});
+</script>
+
+</body>
+</html>
